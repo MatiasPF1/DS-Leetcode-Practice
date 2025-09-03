@@ -1,4 +1,4 @@
-def twoSum(self, numbers, target):
+def twoSumSorted(self, numbers, target):
         left,right=0,len(numbers)-1
         while left<right:
             currentSum=numbers[left]+numbers[right]
